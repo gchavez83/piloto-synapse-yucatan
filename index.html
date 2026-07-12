@@ -28,6 +28,7 @@
 html{scroll-behavior:smooth;}
 body{font-family:var(--sans);font-size:16px;line-height:1.6;color:var(--texto);background:var(--ivory);-webkit-font-smoothing:antialiased;overflow-x:hidden;}
 img{max-width:100%;height:auto;}
+.muni-cols>*,.pc-cols>*,.grid2>*,.grid3>*,.radar-grid>*{min-width:0;}
 a{color:var(--azul);text-decoration:none;}
 a:hover{text-decoration:underline;}
 .wrap{max-width:1140px;margin:0 auto;padding:0 28px;}
@@ -360,6 +361,27 @@ footer .fdisc{margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255
   .after-hero{height:0;}
   a{color:var(--azul) !important;}
   .insight-hero .tag .dot{animation:none;}
+}
+</style>
+
+<style id="responsive-fix">
+*,*::before,*::after{box-sizing:border-box;}
+html,body{max-width:100%;overflow-x:hidden;}
+.tscroll{min-width:0;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;}
+.tscroll table.comp{min-width:640px;}
+img{max-width:100%;height:auto;}
+.muni-cols>*,.pc-cols>*,.grid2>*,.grid3>*,.radar-grid>*{min-width:0;}
+h1{overflow-wrap:break-word;}
+@media (max-width:560px){
+  .hbar-row{grid-template-columns:92px 1fr 52px !important;gap:8px !important;}
+  .risk-mets,.muni-kpis,.insight-hero .metline{gap:14px !important;}
+  .eyebrow{flex-wrap:wrap;}
+  .qcard .meta,.post-link .pm{gap:8px;}
+}
+@media (max-width:430px){
+  h1{font-size:29px !important;line-height:1.15 !important;}
+  .kpi-hero .num,.kpi-grid .num{font-size:34px !important;}
+  .hbar-row{grid-template-columns:80px 1fr 46px !important;}
 }
 </style>
 </head>
@@ -858,14 +880,14 @@ footer .fdisc{margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255
       <p class="desc">Comparativa de los tres municipios foco y desglose de su agenda: tópicos por engagement, sentimiento, temas en aceleración y publicaciones de referencia con liga directa.</p>
     </div>
     <div class="tbl-scroll">
-      <table class="comp">
+      <div class="tscroll"><table class="comp">
         <thead><tr><th>Municipio</th><th>Posts</th><th>Engagement</th><th>Eng./post</th><th>Tópicos dominantes</th><th>Sentimiento (pos/neu/neg)</th></tr></thead>
         <tbody>
 <tr><td class="mu">Mérida</td><td class="num">64</td><td class="num">7,850</td><td class="num">122.7</td><td style="font-size:13px;">Animales y maltrato animal · Salud y hospitales · Cultura, tradiciones y comunidad</td><td><div class="stack" style="max-width:150px;margin-bottom:4px;"><span class="p" style="width:20%"></span><span class="n" style="width:58%"></span><span class="g" style="width:22%"></span></div><span class="num" style="font-size:11.5px;color:var(--gris)">13 / 37 / 14</span></td></tr>
 <tr><td class="mu">Kanasín</td><td class="num">39</td><td class="num">1,111</td><td class="num">28.5</td><td style="font-size:13px;">Obra pública y servicios urbanos · Programas sociales y verano · Seguridad y justicia</td><td><div class="stack" style="max-width:150px;margin-bottom:4px;"><span class="p" style="width:41%"></span><span class="n" style="width:46%"></span><span class="g" style="width:13%"></span></div><span class="num" style="font-size:11.5px;color:var(--gris)">16 / 18 / 5</span></td></tr>
 <tr><td class="mu">Tizimín</td><td class="num">28</td><td class="num">1,280</td><td class="num">45.7</td><td style="font-size:13px;">Cultura, tradiciones y comunidad · Mundial 2026 y afición · Clima y lluvias</td><td><div class="stack" style="max-width:150px;margin-bottom:4px;"><span class="p" style="width:36%"></span><span class="n" style="width:54%"></span><span class="g" style="width:11%"></span></div><span class="num" style="font-size:11.5px;color:var(--gris)">10 / 15 / 3</span></td></tr>
         </tbody>
-      </table>
+      </table></div>
     </div>
     <div class="lecturas">
 <div class="lect">Mérida concentra la agenda &#x27;dura&#x27; (salud, seguridad, gobierno estatal) y el mayor engagement absoluto; su conversación es mayormente neutra-informativa con picos negativos en salud.</div>
